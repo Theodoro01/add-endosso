@@ -1,0 +1,25 @@
+{
+  "name": "s3-transfer-script",
+  "version": "1.0.0",
+  "description": "Script para transferir arquivos entre buckets S3 de diferentes ambientes",
+  "main": "transfer-s3.js",
+  "scripts": {
+    "start": "node transfer-s3.js",
+    "dev": "node transfer-s3.js --env dev",
+    "prod": "node transfer-s3.js --env prod"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.450.0",
+    "@aws-sdk/s3-request-presigner": "^3.450.0",
+    "dotenv": "^16.3.1",
+    "commander": "^11.1.0"
+  },
+  "keywords": [
+    "aws",
+    "s3",
+    "transfer",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
